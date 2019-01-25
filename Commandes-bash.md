@@ -64,6 +64,10 @@ ex. `cut -f 7 conditions.txt`
 
 **sudo [commande]** Super User DO 
 
+## sortir d'un programme avant son exécution complète
+
+**exit [code erreur]** par convention, quand un programme "unix" s'est exécuté jusqu'au bout, il renvoie toujours l'entier "0" au terminal. S'il renvoie une valeur supérieure, cela signifie qu'une erreur (programmée) a été détectée.
+
 ## définir une variable et lui attribuer une valeur
 
 **[nom de la variable] = [valeur de la variable]**
@@ -83,10 +87,9 @@ ex. à l'exclusion de la 1ère ligne (qui contient les titres des colones), affi
 
 ## lancer une commmande dans une autre 
 
-mettre la commande entre deux "`"
+**[commande1 $( [commande2] )]** 
 
-ex. id=`tail -n +2 conditions.txt`
-
+ex. mémoriser la dernière ligne d'un fichier (commade2) dans une variable (commande1) `id = $( tail -n 1 conditions.txt )`
 
 ## répéter une même commande plusieurs fois
 
