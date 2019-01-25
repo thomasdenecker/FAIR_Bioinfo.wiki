@@ -62,7 +62,7 @@ ex. `cut -f 7 conditions.txt`
 
 ## avoir les droits de l'administrateur 
 
-**sudo** Super User DO 
+**sudo [commande]** Super User DO 
 
 ## définir une variable et lui attribuer une valeur
 
