@@ -6,6 +6,8 @@ les commandes et le texte imposé par le langage bash sont donnés en gras, ex. 
 
 les fichiers, variables, ou tout le texte "libre" (possible d'écrire ce qu'on veut) sont donnés entre "<" ">" (à supprimer des lignes de commande)
 
+sur un MacOSX, il faut remplacer toutes les commandes **apt-get** par **brew**
+
 # Commandes bash
 
 ## créer un répertoire
