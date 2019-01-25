@@ -3,6 +3,7 @@ Présentation des commandes **bash** utilisée lors de la session 2 ![Github](ht
 ## Conventions
 
 les commandes et le texte imposé par le langage bash sont donnés en gras, ex. **cd**
+
 les fichiers, variables, ou tout le texte "libre" (possible d'écrire ce qu'on veut) sont donnés entre "<" ">" (à supprimer des lignes de commande)
 
 # Commandes bash
@@ -10,11 +11,13 @@ les fichiers, variables, ou tout le texte "libre" (possible d'écrire ce qu'on v
 ## créer un répertoire
 
 **mkdir <repertoire>** MaKe DIRectory
+
 ex. `mkdir Project`
 
 ## aller dans un répertoire
 
 **cd <repertoire>** Change Directory 
+
 ex. `cd Project`
 
 ## lister les documents présents
