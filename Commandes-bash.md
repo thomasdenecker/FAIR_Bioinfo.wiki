@@ -4,7 +4,7 @@ Présentation des commandes **bash** utilisées lors de la session 2 ![Github](h
 
 les commandes et le texte imposé par le langage bash sont donnés en gras, ex. **cd**
 
-les fichiers, variables, ou tout le texte "libre" (possible d'écrire ce qu'on veut) sont donnés entre "<" ">" (à supprimer des lignes de commande)
+les fichiers, variables, ou tout le texte "libre" (possible d'écrire ce qu'on veut) sont donnés entre "[" "]" (à supprimer des lignes de commande)
 
 sur un MacOSX, il faut remplacer toutes les commandes **apt-get** par **brew**
 
@@ -12,40 +12,51 @@ sur un MacOSX, il faut remplacer toutes les commandes **apt-get** par **brew**
 
 ## créer un répertoire
 
-**mkdir <repertoire>** MaKe DIRectory
+**mkdir [repertoire]** MaKe DIRectory
 
 ex. `mkdir Project`
 
 ## aller dans un répertoire
 
-**cd <repertoire>** Change Directory 
+**cd [repertoire]** Change Directory 
 
 ex. `cd Project`
 
 ## lister les documents présents
 
 **ls** LiSt
+
 ex. `ls` 
 
 **ls -a** LiSt All
+
 ex. `ls -a`
 
 ## afficher du texte à l'écran
 
-**echo <texte à afficher>**
+**echo [texte à afficher]**
+
 ex. `echo texte`
 
 ## afficher les lignes de la fin d'un fichier
 
-**tail <fichier>** 
+**tail [fichier]** 
+
 ex. `tail conditions.txt` 
 
-**tail -n <nombre de lignes> <fichier>** pour spécifier le nombre de lignes à afficher (en commençant par la fin)
-ex. affichier la dernière ligne : 
-`tail -n 1 conditions.txt` 
+**tail -n [nombre de lignes] [fichier]** pour spécifier le nombre de lignes à afficher (en commençant par la fin)
 
-**tail -n +2 <fichier>**  pour spécifier toutes les lignes sauf la première
+ex. affichier la dernière ligne : `tail -n 1 conditions.txt` 
+
+**tail -n +2 [fichier]**  pour spécifier toutes les lignes sauf la première
+
 ex. `tail -n +2 conditions.txt**
+
+## sélectionner une colonne d'un fichier
+
+**cut -f [numéro de la colonne] [fichier]**
+
+ex. `cut -f 7 conditions.txt`
 
 # bash un peu plus avancé, coder en bash
 
@@ -53,16 +64,29 @@ ex. `tail -n +2 conditions.txt**
 
 **sudo** Super User DO 
 
+## définir une variable et lui attribuer une valeur
 
-## définir une variable
+**[nom de la variable] = [valeur de la variable]**
 
-**<nom de la variable> = <valeur de la variable>**
-ex. 
+ex. `id=SRR3105699`
 
-## répéter les mêmes commandes plusieurs fois
+puis pour accéder à la valeur d'une variable dans une commande : **${[nom de la varaible]}**
 
-faire une boucle pour 
-**for <variable> in <liste de valeurs> ; do <commandes> ; done
+ex. `echo ${id}`
+
+## enchaîner 2 commmandes avec un *pipe*
+
+**[commande 1] | [commande 2]**
+
+ex. à l'exclusion de la 1ère ligne (qui contient les titres des colones), afficher la 1ère colonne : 
+`tail -n +2 conditions.txt | cut -f 5`
+
+## répéter une même commande plusieurs fois
+
+faire une *boucle pour*
+
+**for <variable> in <liste de valeurs> ; do <commandes> ; done**
+
 ex. boucle pour afficher 3 valeurs, 4, 6 puis 8 : 
 ``` 
 for i in 4 6 8 ; do
