@@ -2,11 +2,11 @@ Présentation des commandes **bash** utilisées lors de la session 2 ![Github](h
 
 ## Conventions
 
-les commandes et le texte imposé par le langage bash sont donnés en gras, ex. **cd**
+* les commandes et le texte imposé par le langage bash sont donnés en gras, ex. **cd**
 
-les fichiers, variables, ou tout le texte "libre" (possible d'écrire ce qu'on veut) sont donnés entre "{" "}" (à supprimer des lignes de commande)
+* les fichiers, variables, ou tout le texte "libre" (possible d'écrire ce qu'on veut) sont donnés entre "{" "}" (le couple de "{" et "}" est à supprimer des lignes de commande)
 
-sur un MacOSX, il faut remplacer toutes les commandes **apt-get** par **brew**
+* sur un MacOSX, il faut remplacer toutes les commandes **apt-get** par **brew**
 
 # Commandes bash de base
 
@@ -46,9 +46,9 @@ ex. `tail conditions.txt`
 
 **tail -n {nombre de lignes} {fichier}** pour spécifier le nombre de lignes à afficher (en commençant par la fin)
 
-ex. affichier la dernière ligne : `tail -n 1 conditions.txt` 
+ex. afficher la dernière ligne : `tail -n 1 conditions.txt` 
 
-**tail -n +{numéro de la ligne où commencer} {fichier}**  pour spécifier toutes les lignes sauf les premières (si on met +2, cela affiche toutes les lignes sauf la première qui contient le titre des colonnes)
+**tail -n +{numéro de la ligne où commencer} {fichier}**  pour spécifier toutes les lignes sauf les premières (si on met +2, cela affiche toutes les lignes sauf la première qui, par exemple, contiendrait le titre des colonnes)
 
 ex. `tail -n +2 conditions.txt`
 
@@ -68,7 +68,7 @@ ex. `cut -f 7 conditions.txt`
 
 ## sortir d'un programme avant son exécution complète
 
-**exit {code erreur}** par convention, quand un programme "unix" s'est exécuté jusqu'au bout, il renvoie toujours l'entier "0" au terminal. S'il renvoie une valeur supérieure, cela signifie qu'une erreur (programmée) a été détectée.
+**exit {code erreur}** par convention, quand un programme "unix" s'est exécuté jusqu'au bout, il renvoie toujours l'entier "0" au terminal. S'il renvoie une valeur supérieure, cela signifie qu'une erreur (programmée et donc documentée) a été détectée.
 
 ## définir une variable et lui attribuer une valeur
 
@@ -76,7 +76,7 @@ ex. `cut -f 7 conditions.txt`
 
 ex. `id=SRR3105699`
 
-puis pour accéder à la valeur dans une commande : **${{nom de la varaible}}**
+puis pour accéder à la valeur dans une commande : **${{nom de la varaible}}** 
 
 ex. `echo ${id}`
 
