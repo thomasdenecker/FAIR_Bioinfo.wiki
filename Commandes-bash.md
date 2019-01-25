@@ -48,7 +48,7 @@ ex. `tail conditions.txt`
 
 ex. affichier la dernière ligne : `tail -n 1 conditions.txt` 
 
-**tail -n +2 [fichier]**  pour spécifier toutes les lignes sauf la première
+**tail -n +2 [fichier]**  pour spécifier toutes les lignes sauf la première (ici le +2)
 
 ex. `tail -n +2 conditions.txt`
 
