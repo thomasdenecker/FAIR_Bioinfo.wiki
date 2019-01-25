@@ -10,7 +10,7 @@ bash est un des langages qui permet d'executer des commandes dans un terminal.
 
 * sur un MacOSX, il faut remplacer toutes les commandes **apt-get** par **brew**
 
-# Commandes bash de base
+# Commandes bash 
 
 ## créer un répertoire
 
@@ -30,7 +30,7 @@ ex. `cd Project`
 
 ex. `ls` 
 
-**ls -a** : LiSt All (inclus les fichiers "cachés", ceux dont le nom commence par un ".")
+**ls -a** : l'option "-a" (All) permet d'inclure les fichiers "cachés" (ceux dont le nom commence par un ".")
 
 ex. `ls -a`
 
@@ -62,11 +62,32 @@ La première colonne porte le numéro 1.
 
 ex. `cut -f 7 conditions.txt`
 
-# bash un peu plus avancé, coder en bash
+# Autres outils qui fonctionnent comme des commandes bash une fois installés
+
+## récupérer et installer un logiciel
+
+**apt-get install [logiciel]** APTitude(le logiciel ubuntu qui permet de rechercher des logiciels)-get (récupérer) install (pour lancer l'installation automatique)
+
+ex. pour installer **tree** : `sudo apt-get install tree` 
 
 ## avoir les droits de l'administrateur 
 
 **sudo {commande}** Super User DO 
+
+## déposer son code sur github
+
+voir la session 1 de ![FAIR_bioinfo](https://github.com/thomasdenecker/FAIR_bioinfo)
+ex. avec **git** 
+```
+git pull
+git status
+git add .
+git commint -m "{objectif du commit}" 
+git push
+```
+le fichier **.gitignore** permet de lister les fichiers qui ne doivent pas être déposés (les données, les documents word, excel, etc, ...)
+
+# bash un peu plus avancé, coder en bash
 
 ## sortir d'un programme avant son exécution complète
 
@@ -93,7 +114,7 @@ id=SRR3105699
 echo ${id}
 ```
 
-## enchaîner 2 commmandes dont le résultat de la première devient le point de départ de la suivante
+## enchaîner des commmandes dont le résultat de la première devient le point de départ de la suivante
 
 avec un *pipe*
 
@@ -108,7 +129,7 @@ ex. à l'exclusion de la 1ère ligne (parce qu'elle contient les titres des colo
 
 ex. mémoriser la dernière ligne d'un fichier (commade2) dans une variable (commande1) : `id = $( tail -n 1 conditions.txt )`
 
-## répéter une même commande plusieurs fois
+## répéter une même commande plusieurs fois en changeant une valeur
 
 avec une *boucle pour*
 
@@ -135,24 +156,3 @@ if [ "$md5_local" == "$md5" ]
 fi
 ```
 
-# Autres outils qui fonctionnent comme des commandes bash une fois installés
-
-## récupérer et installer un logiciel
-
-**apt-get install [logiciel]** APTitude(le logiciel ubuntu qui permet de rechercher des logiciels)-get (récupérer) install (pour lancer l'installation automatique)
-
-ex. pour installer **tree** : `sudo apt-get install tree` 
-
-## déposer son code sur github
-
-voir la session 1 de ![FAIR_bioinfo](https://github.com/thomasdenecker/FAIR_bioinfo)
-ex. avec **git** 
-```
-git clone {ardresse}
-git pull
-git status
-git add .
-git commint -m "{objectif du commit}" 
-git push
-```
-le fichier **.gitignore** permet de lister les fichiers qui ne doivent pas être déposés (les données, les documents word, excel, etc, ...)
