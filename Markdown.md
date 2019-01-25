@@ -34,20 +34,20 @@ __Un texte aussi en gras__
 __Un texte aussi en gras__
 
 ## Une liste 
-### Ordonnée
-```
-* Item 1
-* Item 2
-  * Item 2.1
-  * Item 2.2
-```
-
-* Item 1
-* Item 2
-  * Item 2.1
-  * Item 2.2
-
 ### Désordonnée
+```
+* Item 1
+* Item 2
+  * Item 2.1
+  * Item 2.2
+```
+
+* Item 1
+* Item 2
+  * Item 2.1
+  * Item 2.2
+
+### Ordonnée
 
 ```
 1. Item 1
