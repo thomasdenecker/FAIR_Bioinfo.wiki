@@ -50,7 +50,7 @@ ex. affichier la dernière ligne : `tail -n 1 conditions.txt`
 
 **tail -n +2 [fichier]**  pour spécifier toutes les lignes sauf la première
 
-ex. `tail -n +2 conditions.txt**
+ex. `tail -n +2 conditions.txt`
 
 ## sélectionner une colonne d'un fichier
 
@@ -80,6 +80,13 @@ ex. `echo ${id}`
 
 ex. à l'exclusion de la 1ère ligne (qui contient les titres des colones), afficher la 1ère colonne : 
 `tail -n +2 conditions.txt | cut -f 5`
+
+## lancer une commmande dans une autre 
+
+mettre la commande entre deux "`"
+
+ex. id=`tail -n +2 conditions.txt`
+
 
 ## répéter une même commande plusieurs fois
 
