@@ -1,4 +1,4 @@
-Présentation des commandes **bash** utilisée lors de la session 2 ![Github](https://github.com/thomasdenecker/FAIR_bioinfo)
+Présentation des commandes **bash** utilisées lors de la session 2 ![Github](https://github.com/thomasdenecker/FAIR_bioinfo)
 
 ## Conventions
 
@@ -8,7 +8,7 @@ les fichiers, variables, ou tout le texte "libre" (possible d'écrire ce qu'on v
 
 sur un MacOSX, il faut remplacer toutes les commandes **apt-get** par **brew**
 
-# Commandes bash
+# Commandes bash de base
 
 ## créer un répertoire
 
@@ -30,10 +30,45 @@ ex. `ls`
 **ls -a** LiSt All
 ex. `ls -a`
 
+## afficher du texte à l'écran
+
+**echo <texte à afficher>**
+ex. `echo texte`
+
+## afficher les lignes de la fin d'un fichier
+
+**tail <fichier>** 
+ex. `tail conditions.txt` 
+
+**tail -n <nombre de lignes> <fichier>** pour spécifier le nombre de lignes à afficher (en commençant par la fin)
+ex. affichier la dernière ligne : 
+`tail -n 1 conditions.txt` 
+
+**tail -n +2 <fichier>**  pour spécifier toutes les lignes sauf la première
+ex. `tail -n +2 conditions.txt**
+
+# bash un peu plus avancé, coder en bash
+
 ## avoir les droits de l'administrateur 
 
 **sudo** Super User DO 
 
+
+## définir une variable
+
+**<nom de la variable> = <valeur de la variable>**
+ex. 
+
+## répéter les mêmes commandes plusieurs fois
+
+faire une boucle pour 
+**for <variable> in <liste de valeurs> ; do <commandes> ; done
+ex. boucle pour afficher 3 valeurs, 4, 6 puis 8 : 
+``` 
+for i in 4 6 8 ; do
+echo ${i} ;
+done
+```
 
 # Autres outils qui fonctionnent comme des commandes bash une fois installés
 
