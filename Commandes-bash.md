@@ -145,8 +145,9 @@ done
 
 ## choisir une commande parmi plusieurs selon le résultat d'un test
 
-** if [ {variable} {test} {valeur} ] then {commande 1.1} ; {commande 1.2} ; else {commande 2.1} ; {commande 2.2} ; fi**
-ex. 
+**if [ {variable} {test} {valeur} ] then {commande 1.1} ; {commande 1.2} ; else {commande 2.1} ; {commande 2.2} ; fi**
+
+ex. vérifier l'accord des valeurs de 2 variables :
 ```
 if [ "$md5_local" == "$md5" ]
     then
