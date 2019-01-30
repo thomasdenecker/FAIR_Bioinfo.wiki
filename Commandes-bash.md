@@ -60,7 +60,7 @@ La première colonne porte le numéro 1.
 
 **cut -f {numéro de la colonne} {fichier}**
 
-ex. `cut -f 7 conditions.txt`
+ex. pour afficher la 7ème colonne `cut -f 7 conditions.txt`
 
 # Autres outils qui fonctionnent comme des commandes bash une fois installés
 
@@ -108,6 +108,7 @@ ex. `echo ${id}`
 2 commandes s'enchainent soient par un ";", soit par un "retour à la ligne" 
 
 ex. avec le ";" : `id=SRR3105699 ; echo ${id}`
+
 ex. avec le retour à la ligne : 
 ```
 id=SRR3105699
@@ -120,7 +121,7 @@ avec un *pipe*
 
 **{commande 1} | {commande 2}**
 
-ex. à l'exclusion de la 1ère ligne (parce qu'elle contient les titres des colones, commande 1), afficher les valeurs de la 1ère colonne (commande 2) : 
+ex. à l'exclusion de la 1ère ligne (parce qu'elle contient les titres des colones, commande 1), afficher les valeurs de la 5ème colonne (commande 2) : 
 `tail -n +2 conditions.txt | cut -f 5`
 
 ## lancer une commmande dans une autre 
