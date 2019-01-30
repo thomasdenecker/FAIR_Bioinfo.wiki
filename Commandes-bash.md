@@ -139,7 +139,7 @@ avec une *boucle pour*
 ex. boucle pour afficher les valeurs 4, 6 et 8 : 
 ``` 
 for i in 4 6 8 ; do
-echo ${i} ;
+    echo ${i} ;
 done
 ```
 
